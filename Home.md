@@ -1,6 +1,5 @@
 # Welcome to the Technical Leaders - GTS DACH Community
 
-
 In IBM GTS we provide a broad range of career opportunities for Technical Professionals in the following professions:
 
 IT Architect, IT Specialist, IT Consultant, Service Solution Manager, Project Manager and Senior Technical Staff Members. A typical career path is to become accredited in a profession, then senior certified and finally thought leader certified. 
